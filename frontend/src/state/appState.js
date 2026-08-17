@@ -1172,6 +1172,55 @@ export async function saveModelAdapterAt(index, adapter) {
   };
 }
 
+export async function appendModelAdapters(adapters) {
+  const incomingAdapters = normalizeModelAdapters(adapters);
+  if (incomingAdapters.length === 0) {
+    return {
+      ok: false,
+      error: "请选择要导入的模型",
+      adapters: [],
+    };
+  }
+
+  const currentConfig = await loadPersistedUserConfig();
+  const currentAdapters = normalizeModelAdapters(currentConfig.modelAdapters);
+  const usedDisplayNames = new Set(currentAdapters.map((adapter) => adapter.displayName).filter(Boolean));
+  const nextAdapters = currentAdapters.slice();
+  const addedAdapters = [];
+
+  for (const item of incomingAdapters) {
+    const adapter = normalizeModelAdapter(item);
+    if (!adapter.displayName) {
+      adapter.displayName = adapter.modelID || "模型";
+    }
+    if (usedDisplayNames.has(adapter.displayName)) {
+      adapter.displayName = buildNextDisplayName(nextAdapters, adapter.displayName);
+    }
+    usedDisplayNames.add(adapter.displayName);
+    nextAdapters.push(adapter);
+    addedAdapters.push(adapter);
+  }
+
+  const result = await persistConfigPayload(
+    {
+      ...currentConfig,
+      modelAdapters: nextAdapters,
+    },
+    { modelAdaptersOnly: true },
+  );
+  if (!result.ok) {
+    return {
+      ...result,
+      adapters: [],
+    };
+  }
+
+  return {
+    ...result,
+    adapters: appState.modelAdapters.slice(-addedAdapters.length),
+  };
+}
+
 export async function fetchAvailableModelIDs(payload) {
   const result = await fetchModelAdapterModels(payload);
   return asArray(result?.models)
@@ -1191,6 +1240,34 @@ export async function deleteModelAdapterAt(index) {
   }
 
   nextAdapters.splice(index, 1);
+
+  return persistConfigPayload(
+    {
+      ...currentConfig,
+      modelAdapters: nextAdapters,
+    },
+    { modelAdaptersOnly: true },
+  );
+}
+
+export async function deleteModelAdaptersByIDs(adapterIDs) {
+  const ids = new Set(asArray(adapterIDs).map((item) => asString(item)).filter(Boolean));
+  if (ids.size === 0) {
+    return {
+      ok: false,
+      error: "请选择要删除的模型",
+    };
+  }
+
+  const currentConfig = await loadPersistedUserConfig();
+  const currentAdapters = normalizeModelAdapters(currentConfig.modelAdapters);
+  const nextAdapters = currentAdapters.filter((adapter) => !ids.has(adapter.id));
+  if (nextAdapters.length === currentAdapters.length) {
+    return {
+      ok: false,
+      error: "模型配置不存在，无法删除",
+    };
+  }
 
   return persistConfigPayload(
     {
