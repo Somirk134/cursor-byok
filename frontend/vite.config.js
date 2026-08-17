@@ -20,6 +20,38 @@ export default defineConfig({
   build: {
     target: ["es2019", "safari13"],
     cssTarget: "safari13",
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes("node_modules")) {
+            return undefined;
+          }
+          if (id.includes("/vue/") || id.includes("/vue-router/")) {
+            return "vendor-vue";
+          }
+          if (id.includes("/@wailsio/runtime/")) {
+            return "vendor-wails";
+          }
+          if (id.includes("/chart.js/") || id.includes("/vue-chartjs/")) {
+            return "vendor-charts";
+          }
+          if (id.includes("/@floating-ui/")) {
+            return "vendor-floating-ui";
+          }
+          if (id.includes("/sortablejs/")) {
+            return "vendor-sortable";
+          }
+          if (
+            id.includes("/dayjs/")
+            || id.includes("/resize-observer-polyfill/")
+            || id.includes("/copy-text-to-clipboard/")
+          ) {
+            return "vendor-utils";
+          }
+          return "vendor";
+        },
+      },
+    },
   },
   plugins: [
     isDev &&
