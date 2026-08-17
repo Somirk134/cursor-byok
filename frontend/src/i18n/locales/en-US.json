@@ -7,7 +7,6 @@
   "092b520558eff5f2": "Not tested",
   "09ebc2643631ba25": "Cost Estimate",
   "0b0e7478e41fe677": "{0} tooltip text cannot be empty",
-  "0c3b4cf7aa259edb": "Operation failed",
   "0d6b7efd5ccefd8a": "You can configure model channels. Runtime logs are stored in",
   "1117a2f86030d03b": "Cache reads and writes are included in Prompt-side statistics.",
   "11afd2a534395b18": "Valid",
@@ -33,7 +32,6 @@
   "30bb57a50caedc38": "e.g. For everyday code completion and Q&A",
   "3275d7e70bbdc3d5": "{0}'s {1}",
   "32b3c9a50003f77a": "Output tokens are estimated",
-  "33d2d273e2bd5f88": "Failed to open user guide",
   "3463c5585c246df9": "Total: {0}",
   "3468b57e3edbc599": "Aggregated from turn summaries scanned from the history.",
   "35076178fe79a210": "Configuration changed. Please test again.",
@@ -221,11 +219,9 @@
   "f3fae6cccb9004b1": "Custom header name cannot be empty",
   "f474a4108aba4c4c": "Stop Service",
   "f4f0ead1116b5b62": "Enable",
-  "f526ab6eff33039a": "Failed to open author page",
   "f56c6c82203b33f6": "Notice",
   "f61e03f047b786d5": "{0} max output tokens must be a positive integer",
   "f6e1c8b1a6970db5": "Current outbound requests do not use system proxy",
   "fac2a67ad87807c4": "OK",
-  "fb7a4c81729ed0ca": "Stopping...",
-  "fec45092945f8790": "User Guide"
+  "fb7a4c81729ed0ca": "Stopping..."
 }

@@ -84,7 +84,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 378,
+          "line": 319,
           "column": 19
         }
       ]
@@ -101,23 +101,6 @@
         }
       ]
     },
-    "0c3b4cf7aa259edb": {
-      "source": "操作失败",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/layouts/MainLayout.vue",
-          "line": 88,
-          "column": 34
-        },
-        {
-          "file": "src/layouts/MainLayout.vue",
-          "line": 88,
-          "column": 52
-        }
-      ]
-    },
     "0d6b7efd5ccefd8a": {
       "source": "可配置模型渠道；运行日志位于",
       "kind": "text",
@@ -125,8 +108,8 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 51,
-          "column": 1
+          "line": 50,
+          "column": 48
         }
       ]
     },
@@ -137,7 +120,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 180,
+          "line": 172,
           "column": 5
         }
       ]
@@ -149,8 +132,8 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 338,
-          "column": 1
+          "line": 278,
+          "column": 65
         }
       ]
     },
@@ -161,7 +144,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 354,
+          "line": 295,
           "column": 19
         }
       ]
@@ -173,7 +156,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 296,
+          "line": 237,
           "column": 19
         }
       ]
@@ -233,7 +216,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 40,
+          "line": 37,
           "column": 9
         }
       ]
@@ -313,12 +296,12 @@
         },
         {
           "file": "src/views/Home.vue",
-          "line": 118,
+          "line": 56,
           "column": 21
         },
         {
           "file": "src/views/Home.vue",
-          "line": 126,
+          "line": 64,
           "column": 21
         }
       ]
@@ -330,7 +313,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 178,
+          "line": 170,
           "column": 5
         }
       ]
@@ -366,8 +349,8 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 65,
-          "column": 1
+          "line": 64,
+          "column": 48
         }
       ]
     },
@@ -483,20 +466,8 @@
       "refs": [
         {
           "file": "src/components/ModelAdapterTestCard.vue",
-          "line": 146,
-          "column": 1
-        }
-      ]
-    },
-    "33d2d273e2bd5f88": {
-      "source": "打开使用教程失败",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/layouts/MainLayout.vue",
-          "line": 104,
-          "column": 21
+          "line": 145,
+          "column": 7
         }
       ]
     },
@@ -507,7 +478,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 194,
+          "line": 186,
           "column": 5
         }
       ]
@@ -519,7 +490,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 160,
+          "line": 152,
           "column": 5
         }
       ]
@@ -531,8 +502,8 @@
       "refs": [
         {
           "file": "src/components/ModelAdapterTestCard.vue",
-          "line": 125,
-          "column": 1
+          "line": 124,
+          "column": 60
         }
       ]
     },
@@ -604,8 +575,8 @@
         },
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 188,
-          "column": 1
+          "line": 187,
+          "column": 11
         }
       ]
     },
@@ -616,7 +587,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 280,
+          "line": 221,
           "column": 21
         }
       ]
@@ -645,7 +616,7 @@
         },
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 223,
+          "line": 183,
           "column": 11
         },
         {
@@ -722,7 +693,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 192,
+          "line": 184,
           "column": 5
         }
       ]
@@ -734,7 +705,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 304,
+          "line": 245,
           "column": 21
         }
       ]
@@ -758,7 +729,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 153,
+          "line": 145,
           "column": 5
         }
       ]
@@ -782,7 +753,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 61,
+          "line": 53,
           "column": 12
         }
       ]
@@ -806,7 +777,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 152,
+          "line": 144,
           "column": 5
         }
       ]
@@ -818,7 +789,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 187,
+          "line": 179,
           "column": 5
         }
       ]
@@ -859,7 +830,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 45,
+          "line": 42,
           "column": 9
         }
       ]
@@ -958,7 +929,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 176,
+          "line": 168,
           "column": 5
         }
       ]
@@ -1006,7 +977,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 44,
+          "line": 41,
           "column": 9
         }
       ]
@@ -1018,12 +989,12 @@
       "refs": [
         {
           "file": "src/views/Home.vue",
-          "line": 101,
+          "line": 39,
           "column": 21
         },
         {
           "file": "src/views/Home.vue",
-          "line": 111,
+          "line": 49,
           "column": 19
         }
       ]
@@ -1035,7 +1006,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 240,
+          "line": 212,
           "column": 61
         }
       ]
@@ -1047,12 +1018,12 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 218,
+          "line": 197,
           "column": 55
         },
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 221,
+          "line": 200,
           "column": 54
         },
         {
@@ -1236,12 +1207,12 @@
         },
         {
           "file": "src/views/Home.vue",
-          "line": 84,
+          "line": 22,
           "column": 34
         },
         {
           "file": "src/views/Home.vue",
-          "line": 84,
+          "line": 22,
           "column": 52
         },
         {
@@ -1263,7 +1234,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 189,
+          "line": 181,
           "column": 5
         }
       ]
@@ -1287,7 +1258,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 154,
+          "line": 146,
           "column": 5
         }
       ]
@@ -1299,7 +1270,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 303,
+          "line": 244,
           "column": 21
         }
       ]
@@ -1323,7 +1294,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 175,
+          "line": 167,
           "column": 5
         }
       ]
@@ -1364,7 +1335,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 116,
+          "line": 108,
           "column": 49
         }
       ]
@@ -1432,7 +1403,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 149,
+          "line": 141,
           "column": 7
         }
       ]
@@ -1444,7 +1415,7 @@
       "refs": [
         {
           "file": "src/views/Home.vue",
-          "line": 91,
+          "line": 29,
           "column": 21
         }
       ]
@@ -1456,7 +1427,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 183,
+          "line": 159,
           "column": 15
         },
         {
@@ -1473,8 +1444,8 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 390,
-          "column": 1
+          "line": 330,
+          "column": 65
         }
       ]
     },
@@ -1521,7 +1492,7 @@
       "refs": [
         {
           "file": "src/views/Home.vue",
-          "line": 108,
+          "line": 46,
           "column": 13
         }
       ]
@@ -1649,7 +1620,7 @@
         },
         {
           "file": "src/views/Home.vue",
-          "line": 187,
+          "line": 112,
           "column": 68
         }
       ]
@@ -1661,7 +1632,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 165,
+          "line": 157,
           "column": 5
         }
       ]
@@ -1750,8 +1721,8 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 342,
-          "column": 1
+          "line": 282,
+          "column": 23
         }
       ]
     },
@@ -1774,7 +1745,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 77,
+          "line": 74,
           "column": 36
         }
       ]
@@ -1786,7 +1757,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 191,
+          "line": 183,
           "column": 5
         }
       ]
@@ -1839,7 +1810,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 305,
+          "line": 246,
           "column": 21
         }
       ]
@@ -1851,7 +1822,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 163,
+          "line": 155,
           "column": 5
         }
       ]
@@ -2117,7 +2088,7 @@
       "refs": [
         {
           "file": "src/views/Home.vue",
-          "line": 183,
+          "line": 108,
           "column": 47
         }
       ]
@@ -2165,7 +2136,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 190,
+          "line": 182,
           "column": 5
         }
       ]
@@ -2216,7 +2187,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 171,
+          "line": 163,
           "column": 5
         }
       ]
@@ -2288,7 +2259,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 32,
+          "line": 29,
           "column": 12
         }
       ]
@@ -2324,7 +2295,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 280,
+          "line": 221,
           "column": 21
         }
       ]
@@ -2336,7 +2307,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 162,
+          "line": 154,
           "column": 5
         }
       ]
@@ -2360,7 +2331,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 48,
+          "line": 45,
           "column": 12
         }
       ]
@@ -2372,7 +2343,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 326,
+          "line": 267,
           "column": 19
         }
       ]
@@ -2437,7 +2408,7 @@
       "refs": [
         {
           "file": "src/views/Home.vue",
-          "line": 186,
+          "line": 111,
           "column": 63
         }
       ]
@@ -2495,7 +2466,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 150,
+          "line": 142,
           "column": 7
         }
       ]
@@ -2519,7 +2490,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 164,
+          "line": 156,
           "column": 5
         }
       ]
@@ -2666,8 +2637,8 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 170,
-          "column": 1
+          "line": 169,
+          "column": 53
         }
       ]
     },
@@ -2707,12 +2678,12 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 116,
+          "line": 108,
           "column": 38
         },
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 302,
+          "line": 243,
           "column": 21
         }
       ]
@@ -2777,8 +2748,8 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 77,
-          "column": 1
+          "line": 76,
+          "column": 48
         }
       ]
     },
@@ -2801,7 +2772,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 173,
+          "line": 165,
           "column": 5
         }
       ]
@@ -2818,7 +2789,7 @@
         },
         {
           "file": "src/views/Home.vue",
-          "line": 182,
+          "line": 107,
           "column": 56
         }
       ]
@@ -2854,8 +2825,8 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 173,
-          "column": 1
+          "line": 172,
+          "column": 81
         }
       ]
     },
@@ -2878,7 +2849,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 177,
+          "line": 169,
           "column": 5
         }
       ]
@@ -2914,7 +2885,7 @@
       "refs": [
         {
           "file": "src/components/HomeMetricsCard.vue",
-          "line": 186,
+          "line": 178,
           "column": 5
         }
       ]
@@ -2950,7 +2921,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 39,
+          "line": 36,
           "column": 9
         }
       ]
@@ -3059,18 +3030,6 @@
         }
       ]
     },
-    "f526ab6eff33039a": {
-      "source": "打开作者地址失败",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/layouts/MainLayout.vue",
-          "line": 96,
-          "column": 21
-        }
-      ]
-    },
     "f56c6c82203b33f6": {
       "source": "提示",
       "kind": "text",
@@ -3132,7 +3091,7 @@
       "refs": [
         {
           "file": "src/layouts/MainLayout.vue",
-          "line": 50,
+          "line": 47,
           "column": 10
         }
       ]
@@ -3178,18 +3137,6 @@
           "file": "src/state/appState.js",
           "line": 982,
           "column": 40
-        }
-      ]
-    },
-    "fec45092945f8790": {
-      "source": "使用教程",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/layouts/MainLayout.vue",
-          "line": 191,
-          "column": 15
         }
       ]
     }
