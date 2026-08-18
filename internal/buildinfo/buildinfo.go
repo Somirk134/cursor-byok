@@ -3,9 +3,10 @@ package buildinfo
 import "strings"
 
 const (
-	ReleaseRepo    = "leookun/cursor-byok"
-	UpdateBaseURL  = "https://github.com/leookun/cursor-byok/releases/latest/download/"
-	ReleasePageURL = "https://github.com/leookun/cursor-byok/releases"
+	ReleaseRepo    = "lancemorii-git/cursor-byok"
+	ReleaseAPIURL  = "https://gitee.com/api/v5/repos/lancemorii-git/cursor-byok/releases/latest"
+	UpdateBaseURL  = "https://gitee.com/lancemorii-git/cursor-byok/releases/latest/download/"
+	ReleasePageURL = "https://gitee.com/lancemorii-git/cursor-byok/releases"
 )
 
 // Version is injected at build time from build/config.yml.

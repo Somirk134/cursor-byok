@@ -1,6 +1,7 @@
 <script setup>
 import Button from "@/components/ui/Button.vue";
 import Card from "@/components/ui/Card.vue";
+import Input from "@/components/ui/Input.vue";
 import LocaleSelect from "@/components/LocaleSelect.vue";
 import { useMessage } from "@/composables/useMessage";
 import {
@@ -54,6 +55,24 @@ onMounted(async () => {
         <Button variant="primary" :disabled="appState.configSaving" @click="handleSaveConfig">
           {{ appState.configSaving ? "保存中..." : "保存配置" }}
         </Button>
+      </div>
+    </Card>
+
+    <Card>
+      <div class="flex items-center justify-between gap-4">
+        <div>
+          <h2 class="text-base font-medium text-white">Tab 补全服务地址</h2>
+          <div class="text-sm text-[#a3a3a3]">
+            用于 Tab 补全等请求的转发上游；留空表示禁用该转发
+          </div>
+        </div>
+        <div class="w-[360px] max-w-full">
+          <Input
+            v-model="appState.configTabServerBaseURL"
+            type="text"
+            placeholder="https://example.com"
+          />
+        </div>
       </div>
     </Card>
 

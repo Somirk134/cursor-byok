@@ -11,7 +11,9 @@ vars:
   BIN_DIR: "bin"
   APP_VERSION:
     sh: 'go run ./scripts/release version -config ./build/config.yml'
-  RELEASE_REPO: "leookun/cursor-byok"
+  RELEASE_REPO: "lancemorii-git/cursor-byok"
+  RELEASE_DOWNLOAD_HOST: "gitee"
+  RELEASE_PLATFORMS: ""
   RELEASE_BASE_NAME: "cursor-byok"
   RELEASE_SOURCE_PATH: "release-notes.md"
   RELEASE_DIR: '{{.BIN_DIR}}/release/{{.APP_VERSION}}'
@@ -289,7 +291,7 @@ tasks:
     summary: 生成 update.json
     internal: true
     cmds:
-      - go run ./scripts/release manifest -config ./build/config.yml -assets-dir "{{.RELEASE_DIR}}" -out "{{.RELEASE_DIR}}/update.json" -repo "{{.RELEASE_REPO}}" -base-name "{{.RELEASE_BASE_NAME}}" -notes "{{.RELEASE_NOTES_PATH}}"
+      - go run ./scripts/release manifest -config ./build/config.yml -assets-dir "{{.RELEASE_DIR}}" -out "{{.RELEASE_DIR}}/update.json" -repo "{{.RELEASE_REPO}}" -download-host "{{.RELEASE_DOWNLOAD_HOST}}" -platforms "{{.RELEASE_PLATFORMS}}" -base-name "{{.RELEASE_BASE_NAME}}" -notes "{{.RELEASE_NOTES_PATH}}"
 
   release:prepare:
     summary: 在当前主机上生成对应的发布资产

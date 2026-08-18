@@ -5,9 +5,9 @@
 cursor-byok 是 Cursor 后端的本地实现。
 <br>
 <br>
-<a href="https://trendshift.io/repositories/39260?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-39260" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/39260" alt="leookun/cursor-byok | Trendshift" width="250" height="55" /></a>
+<a href="https://trendshift.io/repositories/39260?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-39260" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/39260" alt="cursor-byok | Trendshift" width="250" height="55" /></a>
 
-[使用教程](https://docs.leokun.cn) · [下载最新版](https://github.com/leookun/cursor-byok/releases/latest) · [问题反馈](https://github.com/leookun/cursor-byok/issues) · [English](./README.md)
+[下载最新版](https://github.com/leookun/cursor-byok/releases/latest) · [问题反馈](https://github.com/leookun/cursor-byok/issues) · [English](./README.md)
 
 [![Release](https://img.shields.io/github/v/release/leookun/cursor-byok?style=flat-square)](https://github.com/leookun/cursor-byok/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/leookun/cursor-byok/total?style=flat-square)](https://github.com/leookun/cursor-byok/releases)
@@ -46,8 +46,6 @@ cursor-byok 是一个开源的 Cursor 本地模型接入工具。它通过运行
 3. 测试模型配置；测试通过后返回主界面启动服务。
 4. 打开 Cursor，选择已配置的模型并开始使用 Agent。
 
-更完整的安装、系统配置和常见问题说明，请查看 [详细使用教程](https://docs.leokun.cn)。
-
 ## 模型管理
 
 模型配置支持 OpenAI 与 Anthropic 两类接口协议。每个模型渠道可以独立设置上下文窗口、最大输出 Token、推理强度、自定义请求头和额外请求参数。
@@ -81,26 +79,6 @@ cursor-byok 在本机负责协议适配、模型请求转发、工具调用衔�
 项目将继续改进模型兼容性、Agent 工具链、本地运行稳定性和自托管体验，并探索更多 IDE、Chat 与 Agent 场景。
 
 详细计划与进展请查看 [正式版路线图](https://github.com/leookun/cursor-byok/discussions/32)。
-
-## 社区与支持
-
-- [使用教程](https://docs.leokun.cn)
-- [GitHub Issues](https://github.com/leookun/cursor-byok/issues)
-- [Telegram 交流群](https://t.me/cursor_byok)
-- QQ 交流群：`1095916242`、`1094411438`、`1095918002`、`1094419321`
-
-
-## 开发与贡献
-
-欢迎提交 Issue 和 Pull Request。开发环境、构建命令、项目结构及提交规范请阅读 [贡献指南](./CONTRIBUTING.md)。
-
-
-## 贡献者名单
-
-<a href="https://github.com/leookun/cursor-byok/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=leookun/cursor-byok" />
-</a>
-
 
 ## 许可证
 

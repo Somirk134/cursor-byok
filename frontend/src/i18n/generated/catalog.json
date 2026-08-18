@@ -7,7 +7,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1007,
+          "line": 1012,
           "column": 14
         }
       ]
@@ -181,7 +181,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 50,
+          "line": 51,
           "column": 48
         }
       ]
@@ -277,7 +277,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 984,
+          "line": 989,
           "column": 47
         }
       ]
@@ -337,7 +337,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 197,
+          "line": 171,
           "column": 14
         }
       ]
@@ -393,7 +393,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 35,
+          "line": 36,
           "column": 21
         },
         {
@@ -427,7 +427,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 975,
+          "line": 980,
           "column": 12
         }
       ]
@@ -463,7 +463,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 64,
+          "line": 83,
           "column": 48
         }
       ]
@@ -475,7 +475,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 98,
+          "line": 87,
           "column": 17
         },
         {
@@ -515,7 +515,7 @@
         },
         {
           "file": "src/state/appState.js",
-          "line": 1049,
+          "line": 1054,
           "column": 12
         },
         {
@@ -532,7 +532,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 28,
+          "line": 29,
           "column": 11
         }
       ]
@@ -568,6 +568,18 @@
           "file": "src/components/ModelEditor.vue",
           "line": 603,
           "column": 13
+        }
+      ]
+    },
+    "30fbbe42f01760ee": {
+      "source": "Tab 补全服务地址",
+      "kind": "text",
+      "placeholders": 0,
+      "refs": [
+        {
+          "file": "src/views/Config.vue",
+          "line": 64,
+          "column": 56
         }
       ]
     },
@@ -648,7 +660,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1041,
+          "line": 1046,
           "column": 14
         }
       ]
@@ -716,17 +728,17 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 95,
+          "line": 84,
           "column": 12
         },
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 97,
+          "line": 86,
           "column": 18
         },
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 187,
+          "line": 161,
           "column": 11
         }
       ]
@@ -784,7 +796,7 @@
         },
         {
           "file": "src/views/Config.vue",
-          "line": 63,
+          "line": 82,
           "column": 56
         }
       ]
@@ -796,7 +808,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 61,
+          "line": 58,
           "column": 10
         }
       ]
@@ -808,7 +820,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1005,
+          "line": 1010,
           "column": 5
         }
       ]
@@ -820,7 +832,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 77,
+          "line": 96,
           "column": 53
         }
       ]
@@ -1133,18 +1145,6 @@
         }
       ]
     },
-    "58c6b0935a7216da": {
-      "source": "打开贡献者主页失败",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/components/CursorAccountCard.vue",
-          "line": 73,
-          "column": 21
-        }
-      ]
-    },
     "593a972852ba0004": {
       "source": "Cursor助手｜永久免费｜自定义API",
       "kind": "text",
@@ -1304,7 +1304,7 @@
         },
         {
           "file": "src/views/Config.vue",
-          "line": 25,
+          "line": 26,
           "column": 21
         }
       ]
@@ -1376,7 +1376,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 973,
+          "line": 978,
           "column": 14
         }
       ]
@@ -1441,7 +1441,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 197,
+          "line": 171,
           "column": 14
         }
       ]
@@ -1509,12 +1509,12 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 65,
+          "line": 62,
           "column": 34
         },
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 65,
+          "line": 62,
           "column": 52
         },
         {
@@ -1524,12 +1524,12 @@
         },
         {
           "file": "src/views/Config.vue",
-          "line": 18,
+          "line": 19,
           "column": 34
         },
         {
           "file": "src/views/Config.vue",
-          "line": 18,
+          "line": 19,
           "column": 52
         },
         {
@@ -1573,7 +1573,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 55,
+          "line": 56,
           "column": 14
         }
       ]
@@ -1621,7 +1621,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1297,
+          "line": 1303,
           "column": 14
         }
       ]
@@ -1800,7 +1800,7 @@
         },
         {
           "file": "src/state/appState.js",
-          "line": 1026,
+          "line": 1031,
           "column": 16
         }
       ]
@@ -1901,7 +1901,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 135,
+          "line": 124,
           "column": 56
         }
       ]
@@ -1947,7 +1947,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 970,
+          "line": 975,
           "column": 14
         }
       ]
@@ -2029,7 +2029,7 @@
         },
         {
           "file": "src/views/Config.vue",
-          "line": 75,
+          "line": 94,
           "column": 56
         },
         {
@@ -2094,7 +2094,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 80,
+          "line": 99,
           "column": 66
         }
       ]
@@ -2123,7 +2123,7 @@
         },
         {
           "file": "src/views/Config.vue",
-          "line": 55,
+          "line": 56,
           "column": 14
         }
       ]
@@ -2236,12 +2236,12 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1402,
+          "line": 1408,
           "column": 32
         },
         {
           "file": "src/state/appState.js",
-          "line": 1423,
+          "line": 1429,
           "column": 32
         }
       ]
@@ -2330,7 +2330,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1047,
+          "line": 1052,
           "column": 14
         }
       ]
@@ -2400,12 +2400,12 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 993,
+          "line": 998,
           "column": 12
         },
         {
           "file": "src/state/appState.js",
-          "line": 1036,
+          "line": 1041,
           "column": 87
         }
       ]
@@ -2470,7 +2470,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1347,
+          "line": 1353,
           "column": 14
         },
         {
@@ -2504,7 +2504,7 @@
         },
         {
           "file": "src/state/appState.js",
-          "line": 1180,
+          "line": 1186,
           "column": 14
         }
       ]
@@ -2674,7 +2674,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1022,
+          "line": 1027,
           "column": 16
         }
       ]
@@ -3069,7 +3069,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 96,
+          "line": 85,
           "column": 14
         }
       ]
@@ -3129,7 +3129,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 107,
+          "line": 96,
           "column": 21
         }
       ]
@@ -3153,22 +3153,22 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1194,
+          "line": 1200,
           "column": 48
         },
         {
           "file": "src/state/appState.js",
-          "line": 1318,
+          "line": 1324,
           "column": 28
         },
         {
           "file": "src/state/appState.js",
-          "line": 1320,
+          "line": 1326,
           "column": 38
         },
         {
           "file": "src/state/appState.js",
-          "line": 1355,
+          "line": 1361,
           "column": 93
         },
         {
@@ -3197,7 +3197,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 982,
+          "line": 987,
           "column": 51
         }
       ]
@@ -3245,7 +3245,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 60,
+          "line": 57,
           "column": 42
         }
       ]
@@ -3293,12 +3293,12 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1238,
+          "line": 1244,
           "column": 14
         },
         {
           "file": "src/state/appState.js",
-          "line": 1268,
+          "line": 1274,
           "column": 14
         },
         {
@@ -3366,7 +3366,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 169,
+          "line": 143,
           "column": 53
         }
       ]
@@ -3495,7 +3495,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1004,
+          "line": 1009,
           "column": 5
         }
       ]
@@ -3519,7 +3519,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 76,
+          "line": 95,
           "column": 48
         }
       ]
@@ -3555,7 +3555,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1258,
+          "line": 1264,
           "column": 14
         }
       ]
@@ -3567,7 +3567,7 @@
       "refs": [
         {
           "file": "src/views/Config.vue",
-          "line": 49,
+          "line": 50,
           "column": 56
         },
         {
@@ -3584,7 +3584,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 86,
+          "line": 75,
           "column": 21
         }
       ]
@@ -3613,18 +3613,6 @@
         }
       ]
     },
-    "e4c0daa3c4bea691": {
-      "source": "感谢 @aike0210 对 Cursor 控制面账号功能的贡献。",
-      "kind": "text",
-      "placeholders": 0,
-      "refs": [
-        {
-          "file": "src/components/CursorAccountCard.vue",
-          "line": 146,
-          "column": 20
-        }
-      ]
-    },
     "e53580f8031f13c0": {
       "source": "请在浏览器完成登录，完成后返回 Cursor 重新打开插件市场",
       "kind": "text",
@@ -3632,7 +3620,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 172,
+          "line": 146,
           "column": 81
         }
       ]
@@ -3668,7 +3656,7 @@
       "refs": [
         {
           "file": "src/components/CursorAccountCard.vue",
-          "line": 59,
+          "line": 56,
           "column": 43
         }
       ]
@@ -3733,7 +3721,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 1024,
+          "line": 1029,
           "column": 16
         }
       ]
@@ -3747,6 +3735,18 @@
           "file": "src/layouts/MainLayout.vue",
           "line": 36,
           "column": 9
+        }
+      ]
+    },
+    "eebd44a77f0df00a": {
+      "source": "用于 Tab 补全等请求的转发上游；留空表示禁用该转发",
+      "kind": "text",
+      "placeholders": 0,
+      "refs": [
+        {
+          "file": "src/views/Config.vue",
+          "line": 65,
+          "column": 48
         }
       ]
     },
@@ -3851,7 +3851,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 984,
+          "line": 989,
           "column": 38
         }
       ]
@@ -4000,7 +4000,7 @@
         },
         {
           "file": "src/state/appState.js",
-          "line": 1043,
+          "line": 1048,
           "column": 12
         }
       ]
@@ -4012,7 +4012,7 @@
       "refs": [
         {
           "file": "src/state/appState.js",
-          "line": 982,
+          "line": 987,
           "column": 40
         }
       ]

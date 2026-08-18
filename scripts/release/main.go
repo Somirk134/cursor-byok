@@ -110,8 +110,11 @@ func runManifest(args []string) {
 	configPath := flags.String("config", "build/config.yml", "path to build config")
 	assetsDir := flags.String("assets-dir", "", "directory containing release assets")
 	outputPath := flags.String("out", "", "manifest output file")
-	repo := flags.String("repo", "", "GitHub repo in owner/repo form")
+	repo := flags.String("repo", "", "release repo in owner/repo form")
+	downloadHost := flags.String("download-host", "github", "release download host: github or gitee")
+	downloadBaseURL := flags.String("download-base-url", "", "optional release asset base URL; {version} is replaced with the release version")
 	baseName := flags.String("base-name", "cursor-byok", "release asset basename")
+	platforms := flags.String("platforms", "", "comma-separated platforms to include; empty includes all")
 	notesPath := flags.String("notes", "", "release notes file")
 	_ = flags.Parse(args)
 
@@ -146,10 +149,20 @@ func runManifest(args []string) {
 		Mandatory:    false,
 	}
 
-	for _, spec := range releaseAssets {
+	releaseBaseURL, err := resolveReleaseDownloadBaseURL(*repo, version, *downloadHost, *downloadBaseURL)
+	if err != nil {
+		exitErr(err)
+	}
+
+	selectedAssets, err := selectReleaseAssets(*platforms)
+	if err != nil {
+		exitErr(err)
+	}
+
+	for _, spec := range selectedAssets {
 		filename := fmt.Sprintf("%s-%s-%s%s", *baseName, version, spec.platform, spec.suffix)
 		fullpath := filepath.Join(*assetsDir, filename)
-		asset, err := buildManifestAsset(fullpath, *repo, version, filename)
+		asset, err := buildManifestAsset(fullpath, releaseBaseURL, filename)
 		if err != nil {
 			exitErr(err)
 		}
@@ -207,7 +220,56 @@ func resolveReleaseNotes(sourcePath string) (string, error) {
 	return notes, nil
 }
 
-func buildManifestAsset(path, repo, version, filename string) (updateManifestAsset, error) {
+func selectReleaseAssets(platforms string) ([]assetSpec, error) {
+	requested := strings.TrimSpace(platforms)
+	if requested == "" {
+		return releaseAssets, nil
+	}
+
+	byPlatform := make(map[string]assetSpec, len(releaseAssets))
+	for _, spec := range releaseAssets {
+		byPlatform[spec.platform] = spec
+	}
+
+	var selected []assetSpec
+	seen := make(map[string]bool)
+	for _, part := range strings.Split(requested, ",") {
+		platform := strings.TrimSpace(part)
+		if platform == "" || seen[platform] {
+			continue
+		}
+		spec, ok := byPlatform[platform]
+		if !ok {
+			return nil, fmt.Errorf("unsupported release platform %q", platform)
+		}
+		selected = append(selected, spec)
+		seen[platform] = true
+	}
+	if len(selected) == 0 {
+		return nil, errors.New("platforms did not include any supported release platform")
+	}
+	return selected, nil
+}
+
+func resolveReleaseDownloadBaseURL(repo, version, downloadHost, downloadBaseURL string) (string, error) {
+	base := strings.TrimSpace(downloadBaseURL)
+	if base != "" {
+		base = strings.ReplaceAll(base, "{version}", version)
+		base = strings.ReplaceAll(base, "{tag}", "v"+version)
+		return strings.TrimRight(base, "/") + "/", nil
+	}
+
+	switch strings.ToLower(strings.TrimSpace(downloadHost)) {
+	case "", "github":
+		return fmt.Sprintf("https://github.com/%s/releases/download/v%s/", repo, version), nil
+	case "gitee":
+		return fmt.Sprintf("https://gitee.com/%s/releases/download/v%s/", repo, version), nil
+	default:
+		return "", fmt.Errorf("unsupported download-host %q", downloadHost)
+	}
+}
+
+func buildManifestAsset(path, releaseBaseURL, filename string) (updateManifestAsset, error) {
 	info, err := os.Stat(path)
 	if err != nil {
 		return updateManifestAsset{}, err
@@ -219,7 +281,7 @@ func buildManifestAsset(path, repo, version, filename string) (updateManifestAss
 	}
 
 	return updateManifestAsset{
-		URL:      fmt.Sprintf("https://github.com/%s/releases/download/v%s/%s", repo, version, filename),
+		URL:      releaseBaseURL + filename,
 		Size:     info.Size(),
 		Checksum: "sha256:" + checksum,
 	}, nil

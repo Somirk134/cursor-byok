@@ -53,6 +53,16 @@ type manifestPlatform struct {
 	Checksum string `json:"checksum"`
 }
 
+type giteeRelease struct {
+	TagName string              `json:"tag_name"`
+	Assets  []giteeReleaseAsset `json:"assets"`
+}
+
+type giteeReleaseAsset struct {
+	Name               string `json:"name"`
+	BrowserDownloadURL string `json:"browser_download_url"`
+}
+
 type UpdateInfo struct {
 	Version      string
 	ReleaseDate  string
@@ -183,23 +193,13 @@ func (m *Manager) checkNow(manual bool) {
 }
 
 func (m *Manager) fetchUpdateInfo(ctx context.Context) (*UpdateInfo, error) {
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, buildinfo.UpdateBaseURL+"update.json", nil)
+	manifestURL, err := m.fetchLatestManifestURL(ctx)
 	if err != nil {
 		return nil, err
 	}
 
-	resp, err := m.client.Do(req)
+	data, err := m.fetchManifest(ctx, manifestURL)
 	if err != nil {
-		return nil, err
-	}
-	defer resp.Body.Close()
-
-	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("update manifest request failed: %s", resp.Status)
-	}
-
-	var data manifest
-	if err := json.NewDecoder(resp.Body).Decode(&data); err != nil {
 		return nil, err
 	}
 
@@ -227,6 +227,68 @@ func (m *Manager) fetchUpdateInfo(ctx context.Context) (*UpdateInfo, error) {
 	}, nil
 }
 
+func (m *Manager) fetchLatestManifestURL(ctx context.Context) (string, error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, buildinfo.ReleaseAPIURL, nil)
+	if err != nil {
+		return "", err
+	}
+
+	resp, err := m.client.Do(req)
+	if err != nil {
+		return "", err
+	}
+	defer resp.Body.Close()
+
+	if resp.StatusCode != http.StatusOK {
+		return "", httpStatusError("gitee latest release request failed", resp)
+	}
+
+	var release giteeRelease
+	if err := json.NewDecoder(resp.Body).Decode(&release); err != nil {
+		return "", err
+	}
+
+	for _, asset := range release.Assets {
+		if asset.Name == "update.json" && strings.TrimSpace(asset.BrowserDownloadURL) != "" {
+			return strings.TrimSpace(asset.BrowserDownloadURL), nil
+		}
+	}
+
+	return "", fmt.Errorf("latest Gitee release %s does not include update.json asset", strings.TrimSpace(release.TagName))
+}
+
+func (m *Manager) fetchManifest(ctx context.Context, manifestURL string) (manifest, error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, manifestURL, nil)
+	if err != nil {
+		return manifest{}, err
+	}
+
+	resp, err := m.client.Do(req)
+	if err != nil {
+		return manifest{}, err
+	}
+	defer resp.Body.Close()
+
+	if resp.StatusCode != http.StatusOK {
+		return manifest{}, httpStatusError("update manifest request failed", resp)
+	}
+
+	var data manifest
+	if err := json.NewDecoder(resp.Body).Decode(&data); err != nil {
+		return manifest{}, err
+	}
+	return data, nil
+}
+
+func httpStatusError(prefix string, resp *http.Response) error {
+	body, _ := io.ReadAll(io.LimitReader(resp.Body, 8192))
+	message := strings.TrimSpace(string(body))
+	if message == "" {
+		return fmt.Errorf("%s: %s", prefix, resp.Status)
+	}
+	return fmt.Errorf("%s: %s body=%s", prefix, resp.Status, message)
+}
+
 func (m *Manager) downloadUpdate(ctx context.Context, info *UpdateInfo) (string, error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, info.Asset.URL, nil)
 	if err != nil {
@@ -240,7 +302,7 @@ func (m *Manager) downloadUpdate(ctx context.Context, info *UpdateInfo) (string,
 	defer resp.Body.Close()
 
 	if resp.StatusCode != http.StatusOK {
-		return "", fmt.Errorf("download request failed: %s", resp.Status)
+		return "", httpStatusError("download request failed", resp)
 	}
 
 	tempFile, err := os.CreateTemp("", "cursor-byok-update-*"+archiveSuffix(info.Asset.URL))

@@ -541,6 +541,7 @@ function normalizeConfig(source) {
     providerStreamIdleTimeout: asPositiveInteger(raw.providerStreamIdleTimeout),
     backendListenAddr: asString(raw.configBackendListenAddr) || asString(raw.backendListenAddr),
     proxyListenAddr: asString(raw.configProxyListenAddr) || asString(raw.proxyListenAddr),
+    tabServerBaseURL: asString(raw.configTabServerBaseURL) || asString(raw.tabServerBaseURL),
     modelAdapters: normalizeModelAdapters(raw.modelAdapters),
     homeMetrics: {
       includeCacheWriteInHitRate: asBoolean(homeMetrics.includeCacheWriteInHitRate),
@@ -583,6 +584,7 @@ function buildConfigPayload(source = appState) {
     providerStreamIdleTimeout: normalized.providerStreamIdleTimeout,
     backendListenAddr: normalized.backendListenAddr,
     proxyListenAddr: normalized.proxyListenAddr,
+    tabServerBaseURL: normalized.tabServerBaseURL,
     modelAdapters: normalized.modelAdapters.map(({ id, ...adapter }) => adapter),
     homeMetrics: normalized.homeMetrics,
     lastAgentModelHash: normalized.lastAgentModelHash,
@@ -598,6 +600,7 @@ function applyConfigToState(config, { modelAdaptersOnly = false } = {}) {
   appState.modelAdapters = normalized.modelAdapters;
   appState.configBackendListenAddr = normalized.backendListenAddr;
   appState.configProxyListenAddr = normalized.proxyListenAddr;
+  appState.configTabServerBaseURL = normalized.tabServerBaseURL;
   appState.includeCacheWriteInHitRate = normalized.homeMetrics.includeCacheWriteInHitRate;
   return normalized;
 }
@@ -821,6 +824,7 @@ export const appState = reactive({
   modelAdapterTestResults: {},
   configBackendListenAddr: cachedConfig.backendListenAddr,
   configProxyListenAddr: cachedConfig.proxyListenAddr,
+  configTabServerBaseURL: cachedConfig.tabServerBaseURL,
   includeCacheWriteInHitRate: cachedConfig.homeMetrics.includeCacheWriteInHitRate,
 
   serviceRunning: asBoolean(cachedState.serviceRunning),
@@ -876,6 +880,7 @@ watchSyncEffect(() => {
         serviceListenAddr: appState.serviceListenAddr,
         configBackendListenAddr: appState.configBackendListenAddr,
         configProxyListenAddr: appState.configProxyListenAddr,
+        configTabServerBaseURL: appState.configTabServerBaseURL,
         backendListenAddr: appState.backendListenAddr,
         proxyListenAddr: appState.proxyListenAddr,
         cursorSettingsApplied: appState.cursorSettingsApplied,
@@ -1111,6 +1116,7 @@ export async function persistUserConfig() {
   const currentConfig = await loadPersistedUserConfig();
   return persistConfigPayload({
     ...currentConfig,
+    tabServerBaseURL: appState.configTabServerBaseURL,
     modelAdapters: normalizeModelAdapters(appState.modelAdapters),
     homeMetrics: {
       ...currentConfig.homeMetrics,
